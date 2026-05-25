@@ -12,11 +12,19 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.3.0",
-    "astro": "^6.3.7",
-    "tailwindcss": "^4.3.0"
+    "@astrojs/react": "5.0.5",
+    "@tailwindcss/vite": "4.3.0",
+    "astro": "6.3.7",
+    "lucide-react": "1.16.0",
+    "phaser": "4.1.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "tailwindcss": "4.3.0",
+    "zustand": "5.0.13"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.4.15"
+    "@biomejs/biome": "2.4.15",
+    "@types/react": "19.2.15",
+    "@types/react-dom": "19.2.3"
   }
 }

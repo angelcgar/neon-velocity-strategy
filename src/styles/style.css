@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+	--color-neon-cyan: #00F5FF;
+	--color-neon-magenta: #FF00FF;
+	--color-acid-green: #39FF14;
+	--color-dark-obsidian: #0B0B0B;
+}
